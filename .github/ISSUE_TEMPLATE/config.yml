@@ -1,7 +1,7 @@
 blank_issues_enabled: true
 contact_links:
   - name: Launch Live App (Billuminati)
-    url: https://billuminati.ai.studio
+    url: https://doctorlestrange.github.io/Billuminati/
     about: Open the hosted Billuminati GST Tax Invoice & Billing Studio in your browser
   - name: Security Policy
     url: https://github.com/DoctorLestrange/Billuminati/blob/main/SECURITY.md
